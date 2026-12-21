@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Country Top Trumps</title>
+  <!-- Pixel fonts from Google Fonts (needs internet): Press Start 2P for titles, VT323 for text -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&family=VT323&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+  <header>
+    <h1>COUNTRY TOP TRUMPS</h1>
+    <div class="controls">
+      <button id="newBtn">New tournament</button>
+      <button id="nextBtn" disabled>Next match</button>
+      <button id="autoBtn" disabled>Play all</button>
+      <label><input type="checkbox" id="useAI"> AI commentary</label>
+      <label><input type="checkbox" id="fast"> Fast</label>
+    </div>
+  </header>
+
+  <div id="message"></div>
+
+  <section id="arena"></section>
+
+  <section id="bracket-box">
+    <h2>BRACKET</h2>
+    <div id="bracket"></div>
+  </section>
+
+  <section id="finale" hidden>
+    <div id="champion"></div>
+    <div id="leaderboard"></div>
+  </section>
+
+  <script src="/static/game.js"></script>
+</body>
+</html>

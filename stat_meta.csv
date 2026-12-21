@@ -1,0 +1,14 @@
+stat,label,unit,higher_is_better
+population_m,Population,millions,1
+median_age,Median age,years,0
+life_expectancy,Life expectancy,years,1
+fertility_rate,Fertility rate,births per woman,0
+urban_pct,Urbanization,% of population,1
+literacy_pct,Literacy rate,% of adults,1
+unemployment_pct,Unemployment,% of labour force,0
+happiness_score,Happiness,0-10 scale,1
+homicide_rate,Homicide rate,"per 100,000 people",0
+gdp_per_capita_usd,GDP per capita,US$,1
+internet_pct,Internet users,% of population,1
+infant_mortality,Infant mortality,"deaths per 1,000 births",0
+hdi,Human Development Index,0-1 scale,1
